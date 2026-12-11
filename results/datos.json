@@ -1,0 +1,32 @@
+{
+  "original": 235795,
+  "validas": 235370,
+  "faltantes": {
+    "URL": 0,
+    "label": 0
+  },
+  "filas_conflictivas": 0,
+  "urls_invalidas": 0,
+  "variables": [
+    "Longitud sin esquema",
+    "Longitud del host",
+    "Puntos en host",
+    "Guiones en host",
+    "Dígitos en URL",
+    "Longitud de ruta",
+    "Longitud de consulta",
+    "Host es IP",
+    "Símbolos especiales"
+  ],
+  "semilla": 42,
+  "particiones": {
+    "train": 163709,
+    "val": 36625,
+    "test": 35036
+  },
+  "clases_train": [
+    94595,
+    69114
+  ],
+  "hosts_sin_solapamiento": true
+}

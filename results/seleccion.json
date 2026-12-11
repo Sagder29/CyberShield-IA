@@ -1,0 +1,26 @@
+{
+  "indice": 2,
+  "config": [
+    "mas epocas",
+    0.1,
+    400,
+    1.0,
+    9
+  ],
+  "baseline_validacion": {
+    "exactitud": 0.5488873720136519,
+    "precision": 0.0,
+    "sensibilidad": 0.0,
+    "f1": 0.0,
+    "matriz": [
+      [
+        20103,
+        0
+      ],
+      [
+        16522,
+        0
+      ]
+    ]
+  }
+}
